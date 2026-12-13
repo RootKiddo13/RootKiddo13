@@ -23,7 +23,7 @@ A clear home for the RootKiddo channel, projects, and contact.
 <sub>Astro</sub>
 
 ### [WordListener](https://github.com/RootKiddo13/WordListener)
-Language learning product for everoyone.  
+Language learning product for everyone.  
 <sub>Astro</sub>
 
 <p align="center"><sub>Stay curious.</sub></p>
