@@ -22,8 +22,8 @@ Extract pages or split PDFs in your browser. Files stay on your device.
 A clear home for the RootKiddo channel, projects, and contact.  
 <sub>Astro</sub>
 
-### [EchoidWebsite](https://github.com/RootKiddo13/EchoidWebsite)
-A Turkish-language site for Echoid, an independent technology channel.  
+### [WordListener](https://github.com/RootKiddo13/WordListener)
+Language learning product for everoyone.  
 <sub>Astro</sub>
 
 <p align="center"><sub>Stay curious.</sub></p>
