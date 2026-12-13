@@ -5,8 +5,6 @@
 <p align="center">
   <a href="https://www.youtube.com/@RootKiddo00">YouTube</a>
   &nbsp;·&nbsp;
-  <a href="https://x.com/RootKiddo00">X</a>
-  &nbsp;·&nbsp;
   <a href="https://github.com/RootKiddo13?tab=repositories">Projects</a>
 </p>
 
